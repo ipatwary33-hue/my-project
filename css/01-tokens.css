@@ -1,0 +1,6 @@
+:root{
+ --paper:#ece8df; --sheet:#f6f3ec; --ink:#1c1a17; --river:#14503c; --marigold:#d5932a; --error:#9b2c1f;
+ --head:"Noto Serif Bengali",serif; --body:"Tiro Bangla",serif;
+ --size:1.125rem; --h1:clamp(2rem,4.5vw,3.4rem); --h2:1.5rem; --h3:1.2rem;
+ --s1:.5rem; --s2:1rem; --s3:2rem; --radius:2px;
+}
